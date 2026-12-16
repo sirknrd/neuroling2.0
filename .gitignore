@@ -1,0 +1,5 @@
+*
+!/.gitignore
+!/index.html
+!/README.md
+!/banco-0[1-5].js
